@@ -350,20 +350,6 @@ rm -rf logs/*
 ```
 ---
 
-## 📧 Contato
-
-**diegosilvadef | diegosilvacontato1@gmail.com**
-
-[![YouTube](https://img.shields.io/badge/YouTube-@diegosilvadef-red?style=flat&logo=youtube)](https://youtube.com/@diegosilvadef)
-[![Instagram](https://img.shields.io/badge/Instagram-@diegosilvadef-E4405F?style=flat&logo=instagram)](https://www.instagram.com/diegosilvadef)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-diegosilvadef-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/diegosilvadef/)
-[![GitHub](https://img.shields.io/badge/GitHub-diegosilvadef-181717?style=flat&logo=github)](https://github.com/diegosilvadef)
-
----
-
 <div align="center">
-
-**Feito com ❤️ por [@diegosilvadef](https://youtube.com/@diegosilvadef)**
-
 
 </div>
